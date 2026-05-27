@@ -6,14 +6,22 @@ This is a free static website for the Impact Factor Finder Chrome extension. It 
 - Privacy Policy
 - Terms of Service
 - Donation and Refund Policy
-- Placeholder donation link
-- Placeholder demo video section
+- Chrome Web Store link
+- YouTube demo video
+- Lemon Squeezy donation link
+
+## Current Product Links
+
+- Support email: ahmadarslan31@gmail.com
+- Chrome Web Store: https://chromewebstore.google.com/detail/impact-factor-finder/damonelhcfhpjhgnikakjpjinakfejhe?authuser=0&hl=en-GB
+- Demo video: https://youtu.be/OMp5w2IDpuo
+- Lemon Squeezy donation page: https://impactfactorfinder.lemonsqueezy.com/
 
 ## How to publish on GitHub Pages
 
-1. Create a GitHub account if you do not already have one.
-2. Create a new public repository named `impact-factor-finder`.
-3. Upload all files from this folder to the repository.
+1. Create or open your public GitHub repository.
+2. Upload all files from this folder to the repository root.
+3. Make sure `index.html` is visible directly in the repository root, not inside another nested folder.
 4. Go to repository Settings → Pages.
 5. Under Build and deployment, select:
    - Source: Deploy from a branch
@@ -21,11 +29,8 @@ This is a free static website for the Impact Factor Finder Chrome extension. It 
    - Folder: /root
 6. Save.
 7. Your website will be available at:
-   `https://YOUR-GITHUB-USERNAME.github.io/impact-factor-finder/`
+   `https://YOUR-GITHUB-USERNAME.github.io/YOUR-REPOSITORY-NAME/`
 
-## Things to update before sending to Lemon Squeezy
+## Lemon Squeezy Positioning
 
-- Replace `your-email@example.com` with your real support email in all files.
-- Add your real demo video URL in `index.html`.
-- Add your real Lemon Squeezy donation checkout link after approval.
-- Confirm your Chrome Web Store link is correct.
+Impact Factor Finder is a free Chrome extension. Lemon Squeezy is used only for optional donations/support. Donations do not unlock additional paid or premium features at this time, and no consultation or custom development service is sold through Lemon Squeezy.
